@@ -1,0 +1,16 @@
+enabled_series: [rhythm, harmony, timbre, structure, melody]  # ON/OFF切替
+weights:
+  rhythm:    0.25
+  harmony:   0.35
+  timbre:    0.25
+  structure: 0.10
+  melody:    0.05
+  loud:      0.00  # 表示用のみ（評価からは除外）
+mode:
+  sr: 16000
+  hop: 1024
+  max_duration_sec: 90
+  use_fast_melody: true
+paths:
+  mp3_dir: data/mp3
+  outdir: outputs
